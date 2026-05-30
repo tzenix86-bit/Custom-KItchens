@@ -1,0 +1,6 @@
+{
+  "name": "Tzenix Kitchens",
+  "description": "A high-end, responsive luxury kitchen design landing page featuring bespoke craft, premium material galleries, custom interactive design layouts, and elegant editorial aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
